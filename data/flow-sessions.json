@@ -1,0 +1,10 @@
+{
+  "test-client": {
+    "currentStepId": "goal",
+    "answers": {
+      "ageRange": "25-34"
+    },
+    "completed": false,
+    "updatedAt": "2026-05-04T06:32:23.283Z"
+  }
+}
